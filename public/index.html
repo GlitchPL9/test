@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battery Storage Calculator Replica</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Infinity-style calculator replica</p>
+        <h1>Battery Storage Calculator</h1>
+        <p>
+          Estimate a suitable battery size, installation cost, and indicative payback in under 60 seconds.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Your property details</h2>
+        <form id="calculator-form">
+          <div class="grid">
+            <label>
+              Full name
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Postcode
+              <input type="text" name="postcode" required />
+            </label>
+            <label>
+              Monthly electricity bill (£)
+              <input type="number" name="monthlyBill" min="20" step="1" value="120" required />
+            </label>
+            <label>
+              Peak usage in evening (%)
+              <input type="number" name="peakUsagePercent" min="20" max="95" value="65" required />
+            </label>
+            <label>
+              Backup requirement (hours)
+              <input type="number" name="backupHours" min="1" max="24" value="8" required />
+            </label>
+            <label>
+              Battery preference
+              <select name="batteryPreference" required>
+                <option value="standard">Standard value system</option>
+                <option value="premium">Premium long-cycle system</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit">Calculate my battery plan</button>
+        </form>
+      </section>
+
+      <section class="card result hidden" id="result-card">
+        <h2>Your estimate</h2>
+        <p class="reference" id="reference"></p>
+        <div class="stats">
+          <article>
+            <h3 id="recommendedKwh">-</h3>
+            <p>Recommended battery size</p>
+          </article>
+          <article>
+            <h3 id="estimatedCost">-</h3>
+            <p>Estimated installed cost</p>
+          </article>
+          <article>
+            <h3 id="annualSavings">-</h3>
+            <p>Estimated annual savings</p>
+          </article>
+          <article>
+            <h3 id="paybackYears">-</h3>
+            <p>Estimated payback period</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
