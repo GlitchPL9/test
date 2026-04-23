@@ -1,0 +1,10 @@
+{
+  "name": "battery-storage-calculator-replica",
+  "version": "1.0.0",
+  "description": "Replica battery storage calculator with backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
